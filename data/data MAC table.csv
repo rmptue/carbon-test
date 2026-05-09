@@ -1,0 +1,5 @@
+technology,direct_applicability,max_share_of_baseline,national_cap_tco2_per_year,cost_usd_per_tco2
+CCGT addon (combined-cycle gas) ,PLTG,50%,5000000,0
+Biomass cofiring (direct cofiring retrofit),PLTU,7%,3500000,30
+Biodiesel (PLTD-biodiesel),PLTD,20%,1000000,30
+generic coal heat-rate upgrade,PLTU,3%,3000000,0

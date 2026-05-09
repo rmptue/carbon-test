@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+title: CarbonTippingABM
+type: software
+authors:
+  - given-names: Anjar
+    family-names: Adhiyoso
+    affiliation: The Australian National University; PT PLN (Persero); PT PLN Nusantara Power
+abstract: >-
+  CarbonTippingABM is a Python/Mesa thesis model, dashboard, and experiment
+  harness for studying carbon-pricing policy packages, renewable transition
+  tipping dynamics, reliability screening, and uncertainty-sensitive evidence
+  in the Indonesian power sector.
+keywords:
+  - agent-based model
+  - carbon pricing
+  - Indonesia
+  - power system transition
+  - renewable energy
+  - tipping points
+license: MIT
+version: 0.1.0
+date-released: "2026-05-07"
+url: https://github.com/anjarANU/CarbonTippingABM
+repository-code: https://github.com/anjarANU/CarbonTippingABM

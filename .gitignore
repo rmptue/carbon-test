@@ -1,0 +1,49 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated model outputs and scratch work
+output/
+tmp/
+tmp_*
+*.log
+*.tmp
+*.__tmp_copy.xlsx
+~$*
+
+# Local secrets and machine-specific files
+.env
+.env.*
+data_private/
+
+# Local thesis drafts, scratch notes, and duplicate manual exports
+docs/Appendix_Interview_Derivative_Compilation.csv
+docs/Appendix_Data_Structure_and_Source_Credits.csv
+docs/Appendix_Data_Structure_and_Source_Credits.docx
+docs/CHANGELOG_PARITY.md
+docs/DEPLOYMENT_PATHWAYS.md
+docs/OPTIMIZATION_CHECKLIST.md
+docs/WEB_PACKAGE_DEPLOY_MAP.md
+docs/chapter4/
+docs/chapter5/
+docs/chapter6/
+docs/chapter5_6_merged_draft.md
+docs/THESIS_RQ1_EOI_TREND_BASED_REWRITE.md
+docs/ODD_Integrated_Handbook.docx
+docs/ODD_Integrated_Handbook_CarbonTippingABM.docx
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

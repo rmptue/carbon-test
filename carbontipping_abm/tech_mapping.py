@@ -1,0 +1,51 @@
+"""Technology column mapping for data technology.csv to NetLogo attributes.
+
+Notes:
+- Keys are raw CSV headers (including spacing).
+- Values are NetLogo variable names used in Technologies-own.
+"""
+
+TECH_COLUMN_MAP = {
+    "Code": "TCode",
+    "Type": "TTypeName",
+    " Capacity (Mwe) ": "TCapacity",
+    "Capacity factor (%)": "TCF",
+    "Capacity Factor (%)": "TCF",
+    "Annual Efficiency loss (%)": "TAnnual-Efficiency-Loss",
+    "Overnight cost (USD/kW)": "TCapital-Cost",
+    "Overnight cost (Rupiah/kW)": "TCapital-Cost",
+    "Fuel cost (USD/MWh)": "TFuel-Cost",
+    "Fuel cost (Rupiah/MWh)": "TFuel-Cost",
+    "OM cost (USD/MWh)": "TVarOM-Cost",
+    "OM cost (Rupiah/MWh)": "TVarOM-Cost",
+    "Owner code": "TOwner",
+    "Owner Code": "TOwner",
+    "Lifetime (years)": "TLifetime",
+    "Construction periods (years)": "TConstruction-Period",
+    "C-CO2eq  (kg/MW)": "TGHGCon",
+    "C-Steel (ton/MW)": "TSteel",
+    "C-Aluminium (ton/MW)": "TAluminium",
+    "C-Concrete (ton/MW)": "TConcrete",
+    "C-Energy (GJ/MW)": "TEnergy",
+    "O-CO2eq  (kg/MWh)": "TGHGOps",
+    "Efficiency (%)": "TEfficiency",
+    "Year": "Tyear",
+    "Year Operating Date": "Tyear",
+    "Capital-related OM cost (USD/MW)": "TDepreciation",
+    "Capital-related OM cost (Rupiah/MW)": "TDepreciation",
+    "Rent Cost (USD/MWh)": "TRent-Cost",
+    "Rent Cost (Rupiah/MWh)": "TRent-Cost",
+    "Owner": "TOwnerName",
+    "Minimum load (% capacity)": "TMinLoad",
+    "Ramp time (%full load/min)": "TRampRate",
+    "Region": "TRegion",
+    "Labour cost (USD/MW)": "TLabourCost",
+    "Labour cost (Rupiah/MW)": "TLabourCost",
+    "Carbon Trade Category": "TCarbonTradeCategory",
+    "System Transmission": "TSystemTransmission",
+    "Power Plant": "TPowerPlantName",
+    "Power Plant Name": "TPowerPlantName",
+    "L3 #Machine": "TL3Machine",
+    "L3 Machine": "TL3Machine",
+    "Netto Production (MWh) 2026": "TNettoProduction2026_MWh",
+}

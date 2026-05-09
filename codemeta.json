@@ -1,0 +1,52 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "CarbonTippingABM",
+  "description": "Python/Mesa thesis model, dashboard, and experiment harness for studying carbon-pricing policy packages, renewable transition tipping dynamics, reliability screening, and uncertainty-sensitive evidence in the Indonesian power sector.",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Anjar",
+      "familyName": "Adhiyoso",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "The Australian National University"
+        },
+        {
+          "@type": "Organization",
+          "name": "PT PLN (Persero)"
+        },
+        {
+          "@type": "Organization",
+          "name": "PT PLN Nusantara Power"
+        }
+      ]
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/anjarANU/CarbonTippingABM",
+  "url": "https://github.com/anjarANU/CarbonTippingABM",
+  "version": "0.1.0",
+  "dateCreated": "2026-05-07",
+  "dateModified": "2026-05-07",
+  "datePublished": "2026-05-07",
+  "applicationCategory": "Computational Model",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python"
+    }
+  ],
+  "runtimePlatform": [
+    "Python 3.12"
+  ],
+  "keywords": [
+    "agent-based model",
+    "carbon pricing",
+    "Indonesia",
+    "power system transition",
+    "renewable energy",
+    "tipping points"
+  ]
+}

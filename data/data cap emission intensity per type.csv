@@ -1,0 +1,10 @@
+Category,Power Plant Category,Type,Installed Capacity,Intensity Cap (tCO2e/MWh)
+1,Non-Mine-Mouth and Mine-Mouth Coal Fired Power Plant,PLTU,25 MW <  X < 100 MW,1.297
+2,Non-Mine-Mouth Coal Fired Power Plant,PLTU,100 MW < X  < 400 MW,1.011
+3,Non-Mine-Mouth Coal Fired Power Plant,PLTU,X > 400 MW,0.911
+4,Mine-Mouth ,PLTU,X > 100 MW,1.089
+5,Combined Cycle Gas Power Plant,PLTGU,all,0.482
+6,Open Cycle Gas Power Plant,PLTG,all,0.633
+7,Machine Gas Turbine,PLTMG,all,0.48
+8,Diesel Power Plant,PLTD,all,0.572
+9,Not connected,all,all,depends on type times 1.2
