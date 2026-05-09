@@ -38,11 +38,31 @@ def _argv(argv: list[str]):
         sys.argv = saved
 
 
+def _apply_policy_case(base: dict[str, Any], case_name: str) -> dict[str, Any]:
+    """Tk-free copy of carbontipping_abm.dashboard_live._apply_policy_case.
+
+    Inlined so Streamlit Cloud (headless Linux, no libtk) can run without
+    importing the Tk dashboard module.
+    """
+    cfg = dict(base)
+    strong = case_name in {"strong_benchmark_only", "strong_benchmark_psam"}
+    psam = case_name in {"psam_only", "strong_benchmark_psam"}
+    cfg["enable_carbon_market"] = True
+    cfg["benchmark_tightening_rate"] = cfg["benchmark_tightening_rate"] if strong else 0.0
+    cfg["stringency_roadmap"] = {int(cfg["policy_start_year"]): 1.0}
+    cfg["auction_share"] = (
+        cfg["auction_share"] if (strong or psam) and cfg["enable_carbon_market"] else 0.0
+    )
+    cfg["reserve_absorb_share"] = cfg["reserve_absorb_share"] if psam else 0.0
+    cfg["psam_min_adjustment_share_rho"] = cfg["psam_min_adjustment_share_rho"] if psam else 0.0
+    cfg["psam_intake_rate_phi"] = cfg["psam_intake_rate_phi"] if psam else 0.01
+    return cfg
+
+
 @st.cache_resource
 def _import_model():
     """Lazy import — keeps cold start cheap and surfaces import errors in UI."""
     from carbontipping_abm.run import _build_config, _run_single, parse_args
-    from carbontipping_abm.dashboard_live import _apply_policy_case
     from carbontipping_abm.model import CarbonTippingABMModel, ModelConfig
 
     return {
